@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="addTabFocus()">
+  <header>
+    <h1>Accessible Photo Gallery</h1>
+    <p>Hover over an image or use the Tab key to focus and display it here.</p>
+  </header>
+
+  <main>
+    <div id="image" role="region" aria-label="Selected photo preview">
+      Hover over an image below to display here.
+    </div>
+
+    <section class="gallery" aria-label="Photo thumbnails">
+      <h2>Gallery Thumbnails</h2>
+      <div class="thumbnails">
+        <img class="preview" src="https://picsum.photos/id/1018/600/400" alt="Mountain valley under a bright sky" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <img class="preview" src="https://picsum.photos/id/1015/600/400" alt="Winding river through green hills" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <img class="preview" src="https://picsum.photos/id/1043/600/400" alt="Dramatic cliffs and ocean waves" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <img class="preview" src="https://picsum.photos/id/1025/600/400" alt="Dog wrapped in a warm blanket" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <img class="preview" src="https://picsum.photos/id/1060/600/400" alt="Coffee cup on a wooden table" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <img class="preview" src="https://picsum.photos/id/1050/600/400" alt="Foggy coastline seen from above" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
